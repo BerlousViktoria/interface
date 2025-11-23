@@ -1,0 +1,2 @@
+﻿#include "Slaid.h"
+
